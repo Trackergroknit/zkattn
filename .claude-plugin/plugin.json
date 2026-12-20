@@ -1,0 +1,23 @@
+{
+  "name": "snap-and-trade",
+  "description": "Review execution and context chart screenshots, check stops and risk, and return a short LONG / SHORT / NO TRADE card. Includes US-stock modules and a replay journal.",
+  "version": "2.3.0",
+  "author": {
+    "name": "Kirby54",
+    "url": "https://github.com/Kirby54"
+  },
+  "homepage": "https://github.com/Kirby54/Snap-Trade",
+  "repository": "https://github.com/Kirby54/Snap-Trade",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "trading",
+    "chart-analysis",
+    "technical-analysis",
+    "stop-loss",
+    "take-profit",
+    "backtesting",
+    "paper-trading"
+  ]
+}

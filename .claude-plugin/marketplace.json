@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "snap-and-trade",
+  "description": "Snap & Trade by Kirby54: chart review, risk checks and replay journals.",
+  "owner": {
+    "name": "Kirby54",
+    "url": "https://github.com/Kirby54"
+  },
+  "plugins": [
+    {
+      "name": "snap-and-trade",
+      "description": "Two-timeframe chart review with available-evidence scoring, numerical checks, opening plans, US-stock modules and a replay journal.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Kirby54/Snap-Trade"
+    }
+  ]
+}
